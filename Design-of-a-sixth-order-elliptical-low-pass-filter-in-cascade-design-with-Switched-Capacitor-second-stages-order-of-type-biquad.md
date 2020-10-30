@@ -1,5 +1,3 @@
-  # Design of a sixth order elliptical low pass filter in cascade design with Switched Capacitor second stages order of type biquad
- 
 Table of contents:
 - [Introduction](#introduction)
   * [Switched capacitor filter](#switched-capacitor-filter)
